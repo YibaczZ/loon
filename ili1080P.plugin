@@ -1,9 +1,0 @@
-#!name=Bili1080P
-#!desc=Bilibili解锁1080P画质
-#!author=Custom
-
-[Script]
-http-response ^https?:\/\/app\.bilibili\.com\/x\/v2\/account\/myinfo\? requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Script/bilibili_json.js
-
-[MITM]
-hostname = %APPEND% app.bilibili.com
